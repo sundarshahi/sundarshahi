@@ -1,60 +1,36 @@
-<h1 align="center">Sundar Shahi Thakuri</h1>
+<a href="https://sundarshahithakuri.com.np/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img src="assets/header-light.svg" alt="Sundar Shahi Thakuri. Co-founder and product engineer. 8+ years in production SaaS." width="100%">
+  </picture>
+</a>
 
-<p align="center">
-  Full-stack product engineer — I ship products from interface to infrastructure.
-</p>
+I co-found software products and build them myself, from the first commit to the on-call rota. That's 8+ years of production SaaS so far: cloud telephony at KrispCall, AI storytelling at SparkTales, coastal shipping at Keelspot, and a few products I co-founded. The newest one is in stealth.
 
-<p align="center">
-  <a href="https://sundarshahithakuri.com.np/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/sundarshahi">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://cal.com/sundarshahi/30min">Book a call</a>
-</p>
+Most of my code is now written by AI agents working in parallel. My part is the design, the review, and the tests that prove it works. The tools below came out of that way of working. Each one exists because my agents or my servers needed it and nothing good enough was around.
 
----
+**Rust**
 
-I take things from an empty repo to something running in production — the interface, the
-backend, and the infrastructure underneath it. Six years of that so far, mostly SaaS.
+- **[pdfblaze](https://github.com/sundarshahi/pdfblaze)**: HTML and CSS to PDF, printed the way Chrome prints it, without shipping Chrome.
+- **[ocrblaze](https://github.com/sundarshahi/ocrblaze)**: PaddleOCR PP-OCRv5 with the same output as RapidOCR, in a quarter of the memory.
+- **[turbonnx](https://github.com/sundarshahi/turbonnx)**: ONNX models and LLMs on CPU in pure Rust. No C++, no ONNX Runtime to ship.
+- **[embedblaze](https://github.com/sundarshahi/embedblaze)**: a private text-embedding service that runs on CPU and never logs your text.
+- **[parda](https://github.com/sundarshahi/parda)**: a local proxy that hides your keys and customer data from AI coding agents, then puts them back in the answer.
+- **[bughunt](https://github.com/sundarshahi/bughunt)**: reads the code, attacks the running API and fuzzes the parsers, in one command.
+- **[nodoka](https://github.com/sundarshahi/nodoka)**: keeps your laptop usable while builds, dev servers and agents run.
 
-Lately I've been spending my time on developer tools and LLM plumbing:
+**Agents and LLMs**
 
-- **[llm-gateway](https://github.com/sundarshahi/llm-gateway)** — run Claude and Gemini behind your own server. Go library + HTTP gateway, with OAuth, caching, and clean JSON out.
-- **[drydock](https://github.com/sundarshahi/drydock)** — an agent pipeline that walks a product from idea to launch inside Claude Code.
-- A few small tools I built because I was tired of not having them: [image-kit](https://github.com/sundarshahi/image-kit), [unboilr](https://github.com/sundarshahi/unboilr), [i18n-sheet](https://github.com/sundarshahi/i18n-sheet).
+- **[llm-gateway](https://github.com/sundarshahi/llm-gateway)**: Claude and Gemini behind your own server, with OAuth, caching and JSON-schema output. Go.
+- **[drydock](https://github.com/sundarshahi/drydock)**: 19 agents that take a product from idea to launch inside Claude Code.
+- **[heatsink](https://github.com/sundarshahi/heatsink)** and **[swarfkit](https://github.com/sundarshahi/swarfkit)**: one cools down a laptop that agents are cooking, the other clears the disk space old git worktrees leave behind.
 
-The day job has looked like cloud telephony (KrispCall), AI storytelling (SparkTales), and a
-coastal-shipping platform (Keelspot). I architect on GCP and AWS, and I'm a Google Cloud
-certified Professional Cloud Architect. Mostly I just like the part where a messy idea turns
-into something people actually use.
+**Papers**
 
-### Tech I reach for
+- **[Undo-first exploration for ARC-AGI-3](https://github.com/sundarshahi/undo-first-arc-agi-3)**: an agent that learns which moves it can take back and tries those first. ARC Prize 2026.
+- **[Run the Real Tests](https://github.com/sundarshahi/gemma4-agents-rarely-lose-a-fix)**: do Gemma 4 coding agents ever pass the tests and then hand in something worse? 298 runs, scored step by step. [DOI](https://doi.org/10.5281/zenodo.24050355)
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,go,react,nextjs,svelte,tailwind,nodejs,graphql,gcp,aws,kubernetes,terraform,docker,figma&perline=8" alt="Tech stack" />
-</p>
+**Earlier**: [image-kit](https://github.com/sundarshahi/image-kit), [unboilr](https://github.com/sundarshahi/unboilr), [i18n-sheet](https://github.com/sundarshahi/i18n-sheet), [detect-autofill-react](https://github.com/sundarshahi/detect-autofill-react), and a free [MBBS entrance practice app](https://sundarshahi.github.io/mecee-bl-2083/) for students in Nepal.
 
-### Selected work
-
-| Project | What it is |
-| :--- | :--- |
-| **[llm-gateway](https://github.com/sundarshahi/llm-gateway)** `Go` | Self-hosted gateway for Claude & Gemini — OAuth, caching, structured JSON. |
-| **[drydock](https://github.com/sundarshahi/drydock)** `Python` | 19 specialized agents that take a product from idea to launch in Claude Code. |
-| **[image-kit](https://github.com/sundarshahi/image-kit)** `Svelte` · [live](https://image-kit-web.vercel.app/) | Fast, in-browser image processing toolkit. |
-| **[unboilr](https://github.com/sundarshahi/unboilr)** `TypeScript` | Boilerplate-killing React hooks built on factory patterns. |
-| **[i18n-sheet](https://github.com/sundarshahi/i18n-sheet)** `TypeScript` | Manage app translations straight from a spreadsheet. |
-
-### A few numbers
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sundarshahi&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_title=true&card_width=420" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sundarshahi&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&card_width=340" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sundarshahi&theme=tokyo-night&hide_border=true&height=300&area=true&color=7aa2f7&line=7aa2f7&point=bb9af7" alt="Contribution graph" />
-</p>
-
----
-
-<p align="center">
-  <sub>🇳🇵 Based in Nepal · currently open to interesting work · <a href="https://cal.com/sundarshahi/30min">grab 30 minutes</a></sub>
-</p>
+Google Cloud Professional Cloud Architect. [Portfolio](https://sundarshahithakuri.com.np/) · [LinkedIn](https://www.linkedin.com/in/sundarshahi) · [Book a call](https://cal.com/sundarshahi/30min)

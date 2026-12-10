@@ -1,0 +1,19 @@
+name: Update years of experience
+on:
+  schedule: [{ cron: "0 0 1 * *" }] # 1st of every month
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  bump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          # first job: May 2018
+          years=$(( ( $(date +%Y) * 12 + 10#$(date +%m) - (2018 * 12 + 5) ) / 12 ))
+          sed -i -E "s/[0-9]+\+ years/${years}+ years/g" README.md assets/*.svg
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Years of experience: ${years}" && git push
