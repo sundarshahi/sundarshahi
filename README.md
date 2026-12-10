@@ -2,13 +2,15 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-    <img src="assets/header-light.svg" alt="Sundar Shahi Thakuri. Co-founder and product engineer. 8+ years in production SaaS." width="100%">
+    <img src="assets/header-light.svg" alt="Sundar Shahi Thakuri. Co-founder, builder and engineering lead. 8+ years in production SaaS." width="100%">
   </picture>
 </a>
 
 I co-found software products and build them myself, from the first commit to the on-call rota. That's 8+ years of production SaaS so far: cloud telephony at KrispCall, AI storytelling at SparkTales, coastal shipping at Keelspot, and a few products I co-founded. The newest one is in stealth.
 
-Most of my code is now written by AI agents working in parallel. My part is the design, the review, and the tests that prove it works. The tools below came out of that way of working. Each one exists because my agents or my servers needed it and nothing good enough was around.
+I think like a founder and build like an engineer. I own the hard calls: the architecture, the trade-offs, what we build and what we leave out. Then I lead the build, running AI agents in parallel the way an engineering lead runs a team. Every change passes my review, and nothing ships until a test proves it works. That's how one builder ships what used to take a whole team.
+
+The tools below came out of that work. Each one exists because my agents or my servers needed it and nothing good enough was around.
 
 **Rust**
 
